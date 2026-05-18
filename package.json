@@ -1,7 +1,7 @@
 {
   "name": "webgpu-kline-core",
   "version": "1.0.0",
-  "description": "A high-performance stock K-line chart library powered by WebGPU",
+  "description": "Ahigh-performance, vanilla TypeScript stock K-line & BoxPlot chart library powered by WebGPU.",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -15,16 +15,37 @@
   "files": [
     "dist"
   ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run test && npm run build"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "webgpu",
+    "kline",
+    "stock-chart",
+    "candlestick",
+    "boxplot",
+    "iqr",
+    "typescript",
+    "high-performance"
+  ],
+  "author": "nagikawa",
+  "license": "MIT",
   "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nagikawa/webgpu-kline-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nagikawa/webgpu-kline-core/issues"
+  },
+  "homepage": "https://github.com/Nagikawa/webgpu-kline-core#readme",
   "devDependencies": {
     "@webgpu/types": "^0.1.70",
     "tsup": "^8.5.1",
