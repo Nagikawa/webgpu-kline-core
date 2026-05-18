@@ -1,2 +1,2 @@
-function i(){return"WebGPU K-Line Initialized"}export{i as initChart};
+function l(r){let e=new Float32Array(r.length*8);for(let n=0;n<r.length;n++){let t=r[n],o=n*8,a=new Date(t.t).getTime(),i=Math.min(t.o,t.c)-(t.h-t.l)*.1,m=Math.max(t.o,t.c)+(t.h-t.l)*.1;e[o+0]=a,e[o+1]=t.o,e[o+2]=t.h,e[o+3]=t.l,e[o+4]=t.c,e[o+5]=i,e[o+6]=m,e[o+7]=t.v}return e}function s(){return"WebGPU K-Line Initialized"}export{s as initChart,l as parseBarsToBuffer};
 //# sourceMappingURL=index.mjs.map
